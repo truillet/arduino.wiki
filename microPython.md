@@ -9,4 +9,4 @@ Nous allons utiliser l'outil [*esptool*](https://github.com/espressif/esptool) p
 
 ## IDE MicroPython
 
-* Télécharger l'[IDE](https://github.com/DFRobot/uPyCraft)
+* Télécharger l'[IDE](https://github.com/DFRobot/uPyCraft) {[livre enligne](http://docs.dfrobot.com/upycraft/=)
