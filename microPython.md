@@ -4,8 +4,15 @@
 Pour installer MicroPython sur un NodeMCU, il faut ... un NodeMCU (avec une taille minimum requise de 1 Mo de mémoire).
 
 Ensuite, il faut télécharger le firmware MicroPython (.bin) de la page [*téléchargement MicroPython*](http://micropython.org/download#esp8266) (préférez le firmware stable).
-Nous allons utiliser l'outil [*esptool*](https://github.com/espressif/esptool) pour flasher le firmware.
+Nous allons utiliser l'outil [*esptool*](https://github.com/espressif/esptool) avec python (2.x ou 3.x) pour flasher le firmware.
 
+La dernière version de *esptool.py* peut être directement installée via la commande **pip**
+
+`$ pip install esptool`
+
+Il ne reste plus qu'à flasher le firmware sur le NodeMCU. Pour ce faire, repérer le port série sur lequel le NodeMCU est branché (COMxx sous windows, /dev/ttyACMx sous Linux). Ensuite, lancez la commande suivante (en remplaçant COMx par le bon port et yourfirwmare.bin par le bon nom du fichier téléchargé) : 
+
+`$ python esptool.py --port COMx write_flash 0x1000 yourfirmware.bin`
 
 ## IDE MicroPython
 
