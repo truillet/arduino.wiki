@@ -10,10 +10,15 @@ La dernière version de *esptool.py* peut être directement installée via la co
 
 `$ pip install esptool`
 
-Il ne reste plus qu'à flasher le firmware sur le NodeMCU. Pour ce faire, repérer le port série sur lequel le NodeMCU est branché (COMxx sous windows, /dev/ttyACMx sous Linux). Ensuite, lancez la commande suivante (en remplaçant COMx par le bon port et yourfirwmare.bin par le bon nom du fichier téléchargé) : 
+Il ne reste plus qu'à flasher le firmware sur le NodeMCU. Pour ce faire, repérer le port série sur lequel le NodeMCU est branché (COMxx sous windows, /dev/ttyACMx sous Linux). Ensuite, lancez la commande suivante (en remplaçant COMx par le bon port et esp8266-xxx-vx.xx.bin par le bon nom du fichier téléchargé) : 
 
-`$ python esptool.py --port COMx write_flash 0x1000 yourfirmware.bin`
+`$ python esptool.py --port COMx write_flash 0x1000 esp8266-xxx-vx.xx.bin`
 
-## IDE MicroPython
+"Et voilà" ! MicroPython est accessible depuis votre PC soit en mode REPL (**R**ead-**E**val **P**rint **L**oop) soit au travers d'un IDE
+
+## Utiliser le mode REPL
+
+
+## Utiliser un IDE MicroPython
 
 * Télécharger l'[IDE](https://github.com/DFRobot/uPyCraft) {[livre en ligne](http://docs.dfrobot.com/upycraft/)}
